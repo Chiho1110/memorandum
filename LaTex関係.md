@@ -9,13 +9,10 @@
 EPSファイルの形式の図を入れるためには、2023年版がよいらしい。
 そうでなければ最新版や安定版をおすすめする。
 
-1. TeX LiveのCDイメージのダウンロード
-   https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2023/ をブラウザで開き、texlive2023-20230313.iso をダウンロード。
-2. CDイメージのマウント
-  ダウンロードしてきたtexlive2023-20230313.isoをダブルクリックすると、仮想ドライブにマウントされる。
-3. インストールスクリプトの実行：
-  マウントされたCDの中にある、install-tl-windows.batをダブルクリックして、実行。
-4. インストール
+1. TeX LiveのCDイメージのダウンロードする。`https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2023/` をブラウザで開き、`texlive2023-20230313.iso`をダウンロード。
+2. CDイメージのマウントをする。ダウンロードしてきた`texlive2023-20230313.iso`をダブルクリックすると、仮想ドライブにマウントされる。
+3. インストールスクリプトの実行する。マウントされたCDの中にある、`install-tl-windows.bat`をダブルクリックして、実行。
+4. インストールする。
 
 <a id="2"></a>
 ## LaTexでローマ数字を書きたい。
